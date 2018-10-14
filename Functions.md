@@ -1,6 +1,27 @@
 Here is a list of bot functions you can use.
 
-## Player:Pathfind( CMD, Position, Walk )
+# Player:Debug(Message, Color, IsAError)
+
+This function will show messages in console if the CVar, gmbots_debug_mode, is over 0.
+
+* Message = Self-explanatory.
+* Color = The color of the message, you shouldn't have to use this.
+* IsAError = Used for Player:Error, which isn't gonna be shown in the Wiki, since you shouldn't have to use it.
+
+## Example
+
+```
+ply:Debug("This is a example.",Color(0,255,0),false)
+```
+
+### Output
+
+This would be shown in Green, just use your imagination.
+```
+GMBots Debug, BOT Example: This is a example.
+```
+
+# Player:Pathfind( CMD, Position, Walk )
 
 This function will pathfind for you!
 
@@ -9,7 +30,7 @@ This function will pathfind for you!
 * Position = Vector to pathfind too.
 * Walk = Walk when you're close to the Position.
 
-### Example
+## Example
 
 ```
 if ply.Enemy then
