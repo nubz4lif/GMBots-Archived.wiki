@@ -1,0 +1,64 @@
+# These are functions you can use, but shouldn't.
+
+These functions won't have examples.
+
+## player.CreateGMBot( Name )
+
+This function creates a GMBot.
+
+* Name - What name to give the bot?
+
+## Player:BotJump( CMD,ForceJump )
+
+This function makes the bot jump, with a cooldown.
+
+* CMD = CUserCMD, you get this from GMBotsStart
+* ForceJump = Removes the cooldown.
+
+## Player:Error( msg )
+
+This function just runs Debug, but with a preset color.
+
+## Player:PathfindWithNodes(CMD,Position,Slow)
+
+This function won't work. Do not use.
+
+## Player:PathfindAvoid(CMD)
+
+This is used by Player:Pathfind
+
+* CMD = CUserCMD, you get this from GMBotsStart
+
+## Player:AvoidDirection()
+
+This is used by Player:PathfindAvoid, to get the direction.
+
+## Player:RealVisible(target)
+
+This just runs Player:Visible(target), which is a function normally in Garry's Mod.
+
+## Player:PathFind(CMD,Position)
+
+You may not have noticed, but this one has a capital F, unlike the other one.
+This just runs the other run, but you don't have a Slow parameter.
+
+## Entity:IsDoor()
+
+This checks if the entity is a door.
+This function is also in DarkRP.
+
+## Entity:IsPhysicsProp()
+
+This checks if the entity is a Physics Prop.
+
+## Entity:IsDoorOpen()
+
+This checks if a door is open.
+
+## Entity:IsDoorOpened()
+
+This just runs Entity:IsDoorOpen()
+
+## Entity:IsProp()
+
+This just runs Entity:IsPhysicsProp()
