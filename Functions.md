@@ -88,7 +88,7 @@ ply:BotSay("This is a example.",false,2,true,1)
 
 ### Output
 
-This would take 2.57142857 for the bot to "type".
+This would take 2.57142857 seconds for the bot to "type".
 
 ```
 BOT Example: This is a example.
