@@ -6,7 +6,7 @@ This function will show messages in console if the CVar, gmbots_debug_mode, is o
 
 * Message = Self-explanatory.
 * Color = The color of the message, you shouldn't have to use this.
-* IsAError = Used for Player:Error, which isn't gonna be shown in the Wiki, since you shouldn't have to use it.
+* IsAError = Used for Player:Error, which isn't gonna be shown on this page, since you shouldn't have to use it.
 
 ## Example
 
