@@ -69,3 +69,27 @@ if not ply.Enemy then
     ply:BotWander(cmd)
 end
 ```
+
+# Player:BotSay( Message, TeamOnly, Cooldown, Time, TimeMultiplier )
+
+This function makes the bot say something, but also has more parameters than Player:Say.
+
+* Message = Self-explanatory.
+* TeamOnly = Self-explanatory. Defaults to false.
+* Cooldown = This function has a cooldown, you can use this to modify how long the cooldown is. Defaults to 2.
+* Time = Should the bot take time to "type"? Defaults to false.
+* TimeMultiplier = Multiply how long it would take to "type" by this amount. Defaults to 1.
+
+## Example
+
+```
+ply:BotSay("This is a example.",false,2,true,1)
+```
+
+### Output
+
+This would take 2.57142857 for the bot to "type".
+
+```
+BOT Example: This is a example.
+```
