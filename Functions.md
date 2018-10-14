@@ -1,5 +1,3 @@
-# Functions
-
 Here is a list of bot functions you can use.
 
 ## Player:Pathfind( CMD, Position, Walk )
