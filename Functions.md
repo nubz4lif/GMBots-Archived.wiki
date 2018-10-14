@@ -1,6 +1,6 @@
 Here is a list of bot functions you can use.
 
-# Player:Debug(Message, Color, IsAError)
+# Player:Debug( Message, Color, IsAError )
 
 This function will show messages in console if the CVar, gmbots_debug_mode, is over 0.
 
