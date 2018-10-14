@@ -26,7 +26,7 @@ GMBots Debug, BOT Example: This is a example.
 This function will pathfind for you!
 
 
-* CMD = User CMD, which is the second parameter you get from the GMBotsStart hook.
+* CMD = User CMD, which is the second parameter you get from the 'GMBotsStart' hook.
 * Position = Vector to pathfind too.
 * Walk = Walk when you're close to the Position.
 
@@ -35,5 +35,37 @@ This function will pathfind for you!
 ```
 if ply.Enemy then
     ply:Pathfind(cmd,ply.Enemy:GetPos(),true)
+end
+```
+
+
+# Player:BotFollow( CMD, Target )
+
+This function will follow a target, while also keeping distance.
+
+This function also runs Player:Pathfind when the Target is not visible.
+
+* CMD = User CMD, which is the second parameter you get from the 'GMBotsStart' hook.
+* Target = The target to follow, which should be a player.
+
+## Example
+
+```
+if ply.Friend then
+    ply:BotFollow(cmd,ply.Friend)
+end
+```
+
+# Player:BotWander(CMD)
+
+This function will make the Bot wander to spots in the nav mesh.
+
+* CMD = User CMD, which is the second parameter you get from the 'GMBotsStart' hook.
+
+## Example
+
+```
+if not ply.Enemy then
+    ply:BotWander(cmd)
 end
 ```
