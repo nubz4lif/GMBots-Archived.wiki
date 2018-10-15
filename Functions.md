@@ -80,6 +80,8 @@ This function makes the bot say something, but also has more parameters than Pla
 * Time = Should the bot take time to "type"? Defaults to false.
 * TimeMultiplier = Multiply how long it would take to "type" by this amount. Defaults to 1.
 
+The Time parameter's math is "(string length)/7 * (TimeMultiplier)
+
 ## Example
 
 ```
