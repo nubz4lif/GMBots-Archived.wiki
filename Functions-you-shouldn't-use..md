@@ -6,7 +6,7 @@ These functions won't have examples.
 
 This function creates a GMBot.
 
-* Name - What name to give the bot?
+* Name = What name to give the bot?
 
 ## Player:BotJump( CMD,ForceJump )
 
