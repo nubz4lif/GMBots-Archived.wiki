@@ -95,3 +95,50 @@ This would take 2.57142857 seconds for the bot to "type".
 ```
 BOT Example: This is a example.
 ```
+
+# Player:LookForPlayers( UseTeams )
+
+This function will look for a player, if it find's one, it will return whoever it found.
+
+* UseTeams = Should we only find people on other teams? Defaults to false.
+
+## Example
+
+```
+ply.Enemy = ply:LookForPlayers(false)
+if ply.Enemy then
+    ply:Debug("I found a enemy! "..ply.Enemy:Name())
+end
+```
+
+### Output
+
+Once the player finds a enemy...
+
+```
+GMBots Debug, BOT Example: I found a enemy! Noobz4Life
+```
+
+# Player:BotVisible( Target )
+
+This returns if the Target is visible to the bot or not.
+This isn't the same as Entity:Visible, as this function finds if you can see the target infront of you.
+
+* Target = Self-explanatory.
+
+## Example
+
+```
+ply.Enemy = ply.Enemy or ply:LookForPlayers(false)
+if ply.Enemy and ply:BotVisible(ply.Enemy) then
+    ply:Debug("Enemy is visible!")
+end
+```
+
+### Output
+
+Once the player finds a enemy and the enemy is visible...
+
+```
+GMBots Debug, BOT Example: Enemy is visible
+```
