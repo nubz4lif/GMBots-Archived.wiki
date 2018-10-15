@@ -31,7 +31,7 @@ This is used by Player:Pathfind
 
 ## Player:AvoidDirection()
 
-This is used by Player:PathfindAvoid, to get the direction.
+This doesn't do anything.
 
 ## Player:RealVisible(target)
 
