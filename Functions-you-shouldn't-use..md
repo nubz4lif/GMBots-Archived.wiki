@@ -15,6 +15,8 @@ This function makes the bot jump, with a cooldown.
 * CMD = CUserCMD, you get this from GMBotsStart
 * ForceJump = Removes the cooldown.
 
+This is used by Player:BotCheckJump and Player:Pathfind, you shouldn't have to use this ever.
+
 ## Player:Error( msg )
 
 This function just runs Debug, but with a preset color.
