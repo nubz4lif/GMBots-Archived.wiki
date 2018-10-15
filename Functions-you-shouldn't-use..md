@@ -37,10 +37,10 @@ This is used by Player:PathfindAvoid, to get the direction.
 
 This just runs Player:Visible(target), which is a function normally in Garry's Mod.
 
-## Player:PathFind(CMD,Position)
+## Player:PathFind(CMD,Position,Slow)
 
 You may not have noticed, but this one has a capital F, unlike the other one.
-This just runs the other run, but you don't have a Slow parameter.
+You can run this, as there shouldn't be any problems doing so, but this may be removed in the future.
 
 ## Entity:IsDoor()
 
